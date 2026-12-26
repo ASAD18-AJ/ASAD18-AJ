@@ -1,0 +1,67 @@
+{
+  "username": "ASAD18-AJ",
+  "name": "Asad Jahangir",
+  "accent": "#d7ff3c",
+  "roles": ["Full Stack Developer", "AI/ML Enthusiast"],
+  "chips": ["@ASAD18-AJ", "ASAD"],
+  "headlines": [
+    "AI & Full-Stack Developer",
+    "Building scalable web apps and AI tools"
+  ],
+  "about": "AI & Full-Stack Developer | React.js, Next.js, Node.js, Express.js, MongoDB, Python | Building SaaS applications, developer tooling, AI-powered tools and cloud solutions. Focused on scalable systems and real-world product engineering.",
+  "now": "building AI-powered tools and cloud solutions",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/asad-jahangir-26b823256", "url": "https://www.linkedin.com/in/asad-jahangir-26b823256/"},
+    {"kind": "website", "label": "Portfolio", "handle": "asad-3d-portfolio-sooty-ten.vercel.app", "url": "https://asad-3d-portfolio-sooty-ten.vercel.app/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "PR-Guard---Cost-Sim",
+      "title": "PR Guard",
+      "description": "GitHub App for pull request risk reviews, SQL/API checks and AI-assisted cost projections.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "accent": "#d7ff3c",
+      "tech": ["React", "FastAPI", "PostgreSQL", "Redis", "Docker"],
+      "live_url": ""
+    },
+    {
+      "repo": "code-craft",
+      "title": "Code Craft",
+      "description": "Developer workspace for creating, organizing and exploring code snippets with authentication.",
+      "language": "TypeScript",
+      "language_color": "#3178c6",
+      "accent": "#3de0ff",
+      "tech": ["Next.js", "React", "Convex", "Clerk", "Monaco"],
+      "live_url": "https://code-craft-blush-gamma.vercel.app"
+    },
+    {
+      "repo": "3d-portfolio",
+      "title": "3D Portfolio",
+      "description": "Interactive 3D portfolio with React Three, a secured CMS and administrative content management.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "accent": "#8b6cff",
+      "tech": ["React", "Three.js", "Express", "MongoDB", "GSAP"],
+      "live_url": "https://3d-portfolio-sooty-ten.vercel.app"
+    },
+    {
+      "repo": "real-state-project",
+      "title": "Real Estate",
+      "description": "Full-stack property platform with listing CRUD, seller dashboards, wishlists and real-time chat.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a",
+      "accent": "#ff7a45",
+      "tech": ["React", "Express", "MongoDB", "Socket.IO", "Cloudinary"],
+      "live_url": ""
+    }
+  ],
+  "tools": ["ts", "py", "js", "react", "nextjs", "nodejs", "express", "docker", "postgres", "mongodb", "redis", "threejs"],
+  "ai_expertise": ["Generative AI", "Agentic AI", "RAG", "LLMs", "LangChain", "LangGraph"],
+  "ai_categories": [
+    {"name": "Generative & Agentic AI", "items": "LLMs / Agent Workflows"},
+    {"name": "Retrieval & Reasoning", "items": "RAG / Knowledge Systems"},
+    {"name": "AI Frameworks", "items": "LangChain / LangGraph"}
+  ]
+}
